@@ -1,0 +1,6 @@
+{
+  "name": "OVOBRIAN AI",
+  "description": "Phase 1 ChatGPT-style conversational AI interface by OVOBRIAN TECH with light and dark themes, collapsible sidebar, markdown rendering, and responsive message composer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
